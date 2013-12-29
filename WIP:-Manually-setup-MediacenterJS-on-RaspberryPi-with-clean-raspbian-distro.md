@@ -120,7 +120,8 @@ And the xinitrc file looks like this:
 	
 	# Start the window manager (remove "-use_cursor no" if you actually want mouse interaction)
 	matchbox-window-manager -use_titlebar no -use_cursor no &
-# Start MediacenterJS
+
+        # Start MediacenterJS
 	~/home/pi/mediacenterjs/node server
 
 	# Start the browser (See http://peter.sh/experiments/chromium-command-line-switches/)
