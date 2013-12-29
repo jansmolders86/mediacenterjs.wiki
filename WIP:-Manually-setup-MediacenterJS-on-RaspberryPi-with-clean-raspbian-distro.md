@@ -143,7 +143,8 @@ ct-ng menuconfig`
 
 The menu should show up and you should set up things as instructed by the following walkthrough (checkboxes are selected using the SPACEBAR key and text fields can be edited pressing the ENTER/RETURN key on your keyboard, once you select it with your cursor keys):
 
-`* Paths and misc options
+`
+* Paths and misc options
 (Important) Enable "Try features marked as EXPERIMENTAL"
 (Optional) Change "Prefix directory" (for example, you can put "/opt/cross/x-tools/${CT_TARGET}" there)
 * Target options
