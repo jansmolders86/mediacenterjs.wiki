@@ -1,9 +1,11 @@
 Setup Raspberry Pi
 -------------	
 
-These are the commands you need to use to build nodejs and all other dependencies on a clean Raspbian distro and set it up to boot in kiosk mode. 
+These are the commands you need to use to build nodejs and all other dependencies on a clean Raspbian distro (http://www.raspberrypi.org/downloads) and set it up to boot in kiosk mode. 
 
-__Please note a ready to use distro will be available soon.__
+This is a fairly time consuming task as compiling takes a while on the Raspberry Pi.
+
+__Please note a ready to use distro will be available for download very soon.__
 
 This manual is based on the following sources:
 
