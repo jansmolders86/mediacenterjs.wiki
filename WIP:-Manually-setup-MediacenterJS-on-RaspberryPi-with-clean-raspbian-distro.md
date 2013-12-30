@@ -33,7 +33,7 @@ __Step1: Install dependencies__
 
 __Step2: Download/install MediacenterJS__
 
-	`cd ~/pi
+	`cd ~/
 	npm install mediacenterjs -g`
 
 	
