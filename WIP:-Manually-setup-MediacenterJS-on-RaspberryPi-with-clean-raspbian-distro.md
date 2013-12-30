@@ -25,21 +25,16 @@ __Step1: Install dependencies__
 	wget -N http://nodejs.org/dist/node-latest.tar.gz
 	tar xzvf node-latest.tar.gz && cd node-v* #(remove the "v" in front of the version number in the dialog)
 	./configure
-	checkinstall 
+	sudo checkinstall 
 	
 	Choose option: 3 (version)
 	
 	Change the version to the version without the 'v'. Eg: 0.10.24 NOT v0.10.24`
-	
-	After NodeJS has been built, (which can take some time) 
-	`sudo reboot`
 
 __Step2: Download/install MediacenterJS__
 
-	`cd ~/home/pi
-	git clone https://github.com/jansmolders86/mediacenterjs
-	cd mediacenterjs
-	npm install`
+	`cd ~/pi
+	npm install mediacenterjs -g`
 
 	
 __Step3: Automatic resolution detection__
@@ -77,59 +72,15 @@ Next, add this to /etc/rc.local; it waits for a monitor to be attached to the HD
 	fbset --all --geometry $_XRES $_YRES $_XRES $_YRES $_DEPTH -left 0 -right 0 -upper 0 -lower 0;
 	sleep 1;`
 	
-__Step4: Launching Chromium__
+__Step4: Autostart kiosk Chromium__
 
-With that all done, the installation needs to be told to start-up X using a tailored xinitrc (kept on the boot-partition so that it can easily be edited on a non-Linux machine) by adding the following to /etc/rc.local:
+edit `/etc/xdg/lxsession/LXDE/autostart`  and comment # evything in the file and add these lines:
 
-	`if [ -f /boot/xinitrc ]; then
-		ln -fs /boot/xinitrc /home/pi/.xinitrc;
-		su - pi -c 'startx' &
-	fi`
-	
-And the xinitrc file looks like this:
-
-	`#!/bin/sh
-	while true; do
-
-	# Clean up previously running apps, gracefully at first then harshly
-	killall -TERM chromium 2>/dev/null;
-	killall -TERM matchbox-window-manager 2>/dev/null;
-	sleep 2;
-	killall -9 chromium 2>/dev/null;
-	killall -9 matchbox-window-manager 2>/dev/null;
-
-	# Clean out existing profile information
-	rm -rf /home/pi/.cache;
-	rm -rf /home/pi/.config;
-	rm -rf /home/pi/.pki;
-
-	# Generate the bare minimum to keep Chromium happy!
-	mkdir -p /home/pi/.config/chromium/Default
-	sqlite3 /home/pi/.config/chromium/Default/Web\ Data "CREATE TABLE meta(key LONGVARCHAR NOT NULL UNIQUE PRIMARY KEY, value LONGVARCHAR); INSERT INTO meta VALUES('version','46'); CREATE TABLE keywords (foo INTEGER);";
-
-	# Disable DPMS / Screen blanking
-	xset -dpms
-	xset s off
-
-	# Reset the framebuffer's colour-depth
-	fbset -depth $( cat /sys/module/*fb*/parameters/fbdepth );
-
-	# Hide the cursor (move it to the bottom-right, comment out if you want mouse interaction)
-	xwit -root -warp $( cat /sys/module/*fb*/parameters/fbwidth ) $( cat /sys/module/*fb*/parameters/fbheight )
-
-	# Start the window manager (remove "-use_cursor no" if you actually want mouse interaction)
-	matchbox-window-manager -use_titlebar no -use_cursor no &
-	
-	# Start the window manager (remove "-use_cursor no" if you actually want mouse interaction)
-	matchbox-window-manager -use_titlebar no -use_cursor no &
-
-        # Start MediacenterJS
-	~/home/pi/mediacenterjs/node server
-
-	# Start the browser (See http://peter.sh/experiments/chromium-command-line-switches/)
-	chromium  --app=http://URL.of.your/choice.html
-
-	done;`
+`@xset s off
+@xset -dpms
+@xset s noblank
+@node server 
+@chromium --kiosk --incognito http://localhost:3000`
 	
 __Step5: Install FFMpeg__
 
