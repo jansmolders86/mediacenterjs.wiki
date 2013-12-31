@@ -182,7 +182,7 @@ __Compiling libx264__
      cd /my/path/where/i/keep/my/source/code
      git clone git://git.videolan.org/x264
      cd x264
-     ./configure --host=arm-unknown-linux-gnueabi --enable-static --cross-prefix=${CCPREFIX} --                    prefix=/my/path/were/i/keep/built/arm/stuff --extra-cflags='-march=armv6' --extra-ldflags='-march=armv6'
+     ./configure --host=arm-unknown-linux-gnueabi --enable-static --cross-prefix=${CCPREFIX} --                prefix=/my/path/were/i/keep/built/arm/stuff --extra-cflags='-march=armv6' --extra-ldflags='-march=armv6'
      make
      make install
 
@@ -191,6 +191,6 @@ __Install FFMPEG__
      cd /my/path/where/i/keep/my/source/code
      git clone git://source.ffmpeg.org/ffmpeg.git
      cd ffmpeg
-     ./configure --enable-cross-compile --cross-prefix=${CCPREFIX} --arch=armel --target-os=linux --          prefix=/my/path/were/i/keep/built/arm/stuff --enable-gpl --enable-libx264 --enable-nonfree --extra-cflags="-          I/my/path/were/i/keep/built/arm/stuff/include" --extra-ldflags="-L/my/path/were/i/keep/built/arm/stuff/lib"      --extra-libs=-ldl
+     ./configure --enable-cross-compile --cross-prefix=${CCPREFIX} --arch=armel --target-os=linux --      prefix=/my/path/were/i/keep/built/arm/stuff --enable-gpl --enable-libx264 --enable-nonfree --extra-cflags="-          I/my/path/were/i/keep/built/arm/stuff/include" --extra-ldflags="-L/my/path/were/i/keep/built/arm/stuff/lib"      --extra-libs=-ldl
      make
      make install
