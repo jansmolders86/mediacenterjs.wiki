@@ -41,7 +41,7 @@ __Step2: Download/install MediacenterJS__
      npm install
 
 
-__Step4: Autostart node application on startup__
+__Step3: Autostart node application on startup__
 
 While still being in /home/pi/mediacenterjs/
 
@@ -86,7 +86,7 @@ And reboot
 
      reboot
 	
-__Step3: Automatic resolution detection__
+__Step4: Automatic resolution detection__
 	
 First set the framebuffer up by adding this to /boot/config.txt:
 
@@ -121,7 +121,7 @@ Next, add this to /etc/rc.local; it waits for a monitor to be attached to the HD
 	fbset --all --geometry $_XRES $_YRES $_XRES $_YRES $_DEPTH -left 0 -right 0 -upper 0 -lower 0;
 	sleep 1;
 	
-__Step4: Autostart kiosk Chromium__
+__Step5: Autostart kiosk Chromium__
 
 edit `/etc/xdg/lxsession/LXDE/autostart`  and comment # evything in the file and add these lines:
 
@@ -130,7 +130,7 @@ edit `/etc/xdg/lxsession/LXDE/autostart`  and comment # evything in the file and
      @xset s noblank
      @chromium --kiosk --incognito http://localhost:3000`
 	
-__Step5: Install FFMpeg__
+__Step6: Install FFMpeg__
 
 Building the crosstool-ng
 
