@@ -86,11 +86,23 @@ And reboot
 
      reboot
 	
-__Step4: Automatic resolution detection__
-	
+__Step4: Set resolution__
+
+First we need to get the list of what’s supported by your monitor:
+
+     tvservice -d edid
+     edidparser edid
+
+Find the mode that you want in the resulting list (for me it was “HDMI:EDID DMT mode 34) 1920x1080p @ 60 Hz 
+
+Then edit the config file:
+
+     nano /boot/config.txt
+
+Find the section about HDMI, uncomment it and set the right group and mode from step 2. If your mode description contains “DMT”, the group should be 2, and if it contains “CEA”, it should be 1, so for me that was:
 First set the framebuffer up by adding this to /boot/config.txt:
 
-	# 1900x1200 at 32bit depth, DMT mode
+	# 1900x1080 at 32bit depth, DMT mode
 	disable_overscan=1
 	framebuffer_width=1900
 	framebuffer_height=1200
@@ -98,29 +110,8 @@ First set the framebuffer up by adding this to /boot/config.txt:
 	framebuffer_ignore_alpha=1
 	hdmi_pixel_encoding=1
 	hdmi_group=2
-	
-	
-Next, add this to /etc/rc.local; it waits for a monitor to be attached to the HDMI socket, probes it for its preferred mode, sets that preferred mode and finally resets the framebuffer ready for X to takeover:
-
-	# Wait for the TV-screen to be turned on...
-	while ! $( tvservice --dumpedid /tmp/edid | fgrep -qv 'Nothing written!' ); do
-	bHadToWaitForScreen=true;
-	printf "===> Screen is not connected, off or in an unknown mode, waiting for it to become available...\n"
-	sleep 10;
-	done;
-
-	printf "===> Screen is on, extracting preferred mode...\n"
-	_DEPTH=32;
-	eval $( edidparser /tmp/edid | fgrep 'preferred mode' | tail -1 | sed -Ene 's/^.+(DMT|CEA) \(([0-9]+)\) ([0-9]+)x([0-9]+)[pi]? @.+/_GROUP=\1;_MODE=\2;_XRES=\3;_YRES=\4;/p' );
-	
-	printf "===> Resetting screen to preferred mode: %s-%d (%dx%dx%d)...\n" $_GROUP $_MODE $_XRES $_YRES $_DEPTH
-	tvservice --explicit="$_GROUP $_MODE"
-	sleep 1;
-	
-	printf "===> Resetting frame-buffer to %dx%dx%d...\n" $_XRES $_YRES $_DEPTH
-	fbset --all --geometry $_XRES $_YRES $_XRES $_YRES $_DEPTH -left 0 -right 0 -upper 0 -lower 0;
-	sleep 1;
-	
+        hdmi_mode=34
+		
 __Step5: Autostart kiosk Chromium__
 
 edit `/etc/xdg/lxsession/LXDE/autostart`  and comment # evything in the file and add these lines:
