@@ -62,7 +62,7 @@ add the following file `/etc/init/mediacenterjs.conf` an copy the following scri
         # /root/bin/hoptoad.sh "node.js has started!"
      end script
 	
-__Step4: Set resolution__
+__Step5: Set resolution__
 
 First we need to get the list of what’s supported by your monitor:
 
@@ -88,7 +88,7 @@ First set the framebuffer up by adding this to /boot/config.txt:
 	hdmi_group=2
         hdmi_mode=34
 		
-__Step5: Autostart kiosk luakit__
+__Step6: Autostart kiosk luakit__
 
 Go to: 
      
@@ -115,7 +115,7 @@ Then edit `/etc/xdg/lxsession/LXDE/autostart`  and comment # evything in the fil
      @xset s noblank
      @luakit`
 	
-__Step6: Install FFMpeg__
+__Step7: Install FFMpeg__
 
 Building the crosstool-ng
 
