@@ -15,13 +15,13 @@ https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
 and
 https://trac.ffmpeg.org/wiki/How%20to%20compile%20FFmpeg%20for%20Raspberry%20Pi%20(Raspbian)
 and
-https://github.com/chovy/node-startup
+http://kvz.io/blog/2009/12/15/run-nodejs-as-a-service-on-ubuntu-karmic/
 
 __Step1: Install dependencies__
 
      sudo apt-get update
      sudo apt-get dist-upgrade
-     sudo apt-get install matchbox chromium x11-xserver-utils ttf-mscorefonts-installer xwit sqlite3 libnss3   git subversion texinfo python g++ make checkinstall
+     sudo apt-get install matchbox luakit x11-xserver-utils ttf-mscorefonts-installer xwit sqlite3 libnss3   git subversion texinfo python g++ make checkinstall
 	
      mkdir ~/src && cd $_
      wget -N http://nodejs.org/dist/node-latest.tar.gz
@@ -43,48 +43,7 @@ __Step2: Download/install MediacenterJS__
 
 __Step3: Autostart node application on startup__
 
-While still being in /home/pi/mediacenterjs/
-
-     mkdir log 
-     mkdir pid
-
-Next download node-startup
-
-     cd .. 
-     git clone https://github.com/chovy/node-startup.git
-     cd node-startup/init.d
-
-Edit the node-app script with these settings.
-
-     nano node-app
-
-     NODE_EXEC=/usr/local/bin/node
-     NODE_ENV="production"
-     NODE_APP="server.js"
-     APP_DIR='/home/pi/mediacenterjs';
-     PID_FILE=$APP_DIR/pid/app.pid
-     LOG_FILE=$APP_DIR/log/app.log
-     CONFIG_DIR=$APP_DIR/config
-
-Copy the startup script node-app to your /etc/init.d directory
-
-     sudo bash -l
-     cp ./init.d/node-app /etc/init.d/
-
-Test that it all works:
-
-     /etc/init.d/node-app start
-     /etc/init.d/node-app status
-     /etc/init.d/node-app restart
-     /etc/init.d/node-app stop
-
-Add node-app to the default runlevels
-
-     update-rc.d node-app defaults
-
-And reboot
-
-     reboot
+Follow this guide: http://kvz.io/blog/2009/12/15/run-nodejs-as-a-service-on-ubuntu-karmic/
 	
 __Step4: Set resolution__
 
@@ -112,14 +71,30 @@ First set the framebuffer up by adding this to /boot/config.txt:
 	hdmi_group=2
         hdmi_mode=34
 		
-__Step5: Autostart kiosk Chromium__
+__Step5: Autostart kiosk luakit__
 
-edit `/etc/xdg/lxsession/LXDE/autostart`  and comment # evything in the file and add these lines:
+Go to: 
+     
+     /etc/xdg/luakit
+
+edit: 
+     
+     sudo nano window.lua
+     go to the function window.new and scroll down to you get to 'return w'
+     just above the return, type: w.win.fullscreen = true
+
+Then edit:
+
+     sudo nano globals.lua
+     Set the homepage to 'http://localhost:3000' 
+     adjust the resolution if you want as well
+
+Then edit `/etc/xdg/lxsession/LXDE/autostart`  and comment # evything in the file and add these lines:
 
      @xset s off
      @xset -dpms
      @xset s noblank
-     @chromium --kiosk --incognito http://localhost:3000`
+     @luakit`
 	
 __Step6: Install FFMpeg__
 
