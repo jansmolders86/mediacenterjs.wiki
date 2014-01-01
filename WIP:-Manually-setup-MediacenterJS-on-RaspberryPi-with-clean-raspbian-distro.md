@@ -22,6 +22,8 @@ __Step1: Install dependencies__
      sudo apt-get update
      sudo apt-get dist-upgrade
      sudo apt-get install matchbox luakit x11-xserver-utils ttf-mscorefonts-installer xwit sqlite3 libnss3   git subversion texinfo python g++ make checkinstall upstart
+
+__Step2: Install NodeJS__
 	
      mkdir ~/src && cd $_
      wget -N http://nodejs.org/dist/node-latest.tar.gz
@@ -33,7 +35,7 @@ __Step1: Install dependencies__
 	
      Change the version to the version without the 'v'. Eg: 0.10.24 NOT v0.10.24
 
-__Step2: Download/install MediacenterJS__
+__Step3: Download/install MediacenterJS__
 
      cd /home/pi/
      git clone https://github.com/jansmolders86/mediacenterjs
@@ -41,9 +43,9 @@ __Step2: Download/install MediacenterJS__
      npm install
 
 
-__Step3: Autostart node application on startup__
+__Step4: Autostart node application on startup__
 
-add the followinf file `/etc/init/mediacenterjs.conf` with this script:
+add the following file `/etc/init/mediacenterjs.conf` an copy the following script:
 
      start on started mountall
      stop on shutdown
@@ -52,7 +54,7 @@ add the followinf file `/etc/init/mediacenterjs.conf` with this script:
 
      script
          export HOME="/root"
-         exec /usr/local/bin/node /home/pi/mediacenterjs/server.js >> /var/log/node.log 2>&1
+         exec node /home/pi/mediacenterjs/server.js >> /var/log/node.log 2>&1
      end script
 
      post-start script
