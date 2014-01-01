@@ -21,7 +21,7 @@ __Step1: Install dependencies__
 
      sudo apt-get update
      sudo apt-get dist-upgrade
-     sudo apt-get install matchbox luakit x11-xserver-utils ttf-mscorefonts-installer xwit sqlite3 libnss3   git subversion texinfo python g++ make checkinstall
+     sudo apt-get install matchbox luakit x11-xserver-utils ttf-mscorefonts-installer xwit sqlite3 libnss3   git subversion texinfo python g++ make checkinstall upstart
 	
      mkdir ~/src && cd $_
      wget -N http://nodejs.org/dist/node-latest.tar.gz
@@ -43,7 +43,22 @@ __Step2: Download/install MediacenterJS__
 
 __Step3: Autostart node application on startup__
 
-Follow this guide: http://kvz.io/blog/2009/12/15/run-nodejs-as-a-service-on-ubuntu-karmic/
+add the followinf file `/etc/init/mediacenterjs.conf` with this script:
+
+     start on started mountall
+     stop on shutdown
+     respawn
+     respawn limit 99 5
+
+     script
+         export HOME="/root"
+         exec /usr/local/bin/node /home/pi/mediacenterjs/server.js >> /var/log/node.log 2>&1
+     end script
+
+     post-start script
+        # Optionally put a script here that will notifiy you node has (re)started
+        # /root/bin/hoptoad.sh "node.js has started!"
+     end script
 	
 __Step4: Set resolution__
 
