@@ -95,8 +95,10 @@ Go to:
 edit: 
      
      sudo nano window.lua
-     go to the function window.new and scroll down to you get to 'return w'
-     just above the return, type: w.win.fullscreen = true
+
+go to the function window.new and scroll down to you get to 'return w'. just above the return, type: 
+
+      w.win.fullscreen = true
 
 Then edit:
 
