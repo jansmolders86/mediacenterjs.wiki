@@ -1,5 +1,6 @@
 Setup Raspberry Pi
 -------------	
+__Status: need to find a good browser running on FB!__
 
 These are the commands you need to use to build nodejs and all other dependencies on a clean Raspbian distro (http://www.raspberrypi.org/downloads) and set it up to boot in kiosk mode. 
 
