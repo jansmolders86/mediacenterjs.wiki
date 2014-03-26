@@ -32,3 +32,9 @@ Your plugin is now in the `mediacenterjs-<your-plugin-name>` directory.
 Note: We will automatically append the `mediacenterjs-` to your plugin name. This is so that MediacenterJS's plugin manager will find your plugin once you have submitted it to the node NPM repository.
 
 You can also read the mediacenterjs plugin INSTRUCTION.md file located in your new plugin home folder.
+
+Building an App
+-------------
+
+There are thousands of useful node libraries you can use to build your app. Simply install the module you want with NPM and start using it. 
+In the future there will be a handy package installer to export your app with and I will add example apps.
