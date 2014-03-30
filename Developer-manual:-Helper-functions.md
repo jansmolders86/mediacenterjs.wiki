@@ -81,6 +81,13 @@ Data served by call.
     * app_cache_handler.ensureCacheDirExists(DIR, SUBFOLDER);
     * app_cache_handler.getCacheDir(DIR, SUBFOLDER);
     * app_cache_handler.getCachePath(DIR, SUBFOLDER, FILE);
+
+     /**
+     Get frontend friendly URL to cached file
+     @param app 	    	app cache dir
+     @param subdir 	    	subdir within app cache dir
+     @param filename	    Name of file
+     */
     * app_cache_handler.getFrontendCachePath(APP, SUBFOLDER, FILE);
     * app_cache_handler.clearCache(APP, callback);
 
