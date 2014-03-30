@@ -82,20 +82,20 @@ Data served by call.
     * app_cache_handler.getCacheDir(DIR, SUBFOLDER);
     * app_cache_handler.getCachePath(DIR, SUBFOLDER, FILE);
 
-     /**
-     Get frontend friendly URL to cached file
-     @param app 	    	app cache dir
-     @param subdir 	    	subdir within app cache dir
-     @param filename	    Name of file
-     */
+
+     _Get frontend friendly URL to cached file_
+     _@param app 	    	app cache dir_
+     _@param subdir 	    	subdir within app cache dir_
+     _@param filename	    Name of file_
+ 
     * app_cache_handler.getFrontendCachePath(APP, SUBFOLDER, FILE);
     * app_cache_handler.clearCache(APP, callback);
 
-      /**
-      Download images to cache dir
-      @param app 	    	app cache dir
-      @param subdir 	    	subdir within app cache dir
-      @param url	    		URL of image to be downloaded
-      @param callback        The Callback (returns the contents as string)
-      */
+
+      _Download images to cache dir_
+      _@param app 	    	app cache dir_
+      _@param subdir 	    	subdir within app cache dir_
+      _@param url	    		URL of image to be downloaded_
+      _@param callback        The Callback (returns the contents as string)_
+
     * app_cache_handler.downloadDataToCache(APP,SUBFOLDER, URL callback);
