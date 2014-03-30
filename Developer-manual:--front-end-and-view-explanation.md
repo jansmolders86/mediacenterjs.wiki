@@ -27,6 +27,12 @@ It handles:
 * Keyboard handling
 * Screensaver 
 
+## Tile
+
+The tile located in the public folder has the following dimensions: 160x169px
+
+# Developer manual - view
+
 ## Jade
 
 The views are handled using Jade. If you are not familiar with Jade, it is a indent based HTML template engine. For more information about Jade: view: http://jade-lang.com/
@@ -67,9 +73,7 @@ As seen in the example above, Lingua is used to translate strings used in the ja
 
 The hashtag and brackets followed by lingua. are mandatory. The string after that is the key for the translation file located in /public/translations/transalations_x.json
 
-## Tile
 
-The tile located in the public folder has the following dimensions: 160x169px
 
 
 
