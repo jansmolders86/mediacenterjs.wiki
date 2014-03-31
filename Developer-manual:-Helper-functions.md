@@ -70,7 +70,7 @@ Data served by call.
 
 ### App cache 
 
- The app cache helper consists of several small helpful functions while writing data to disk like metadata, images etc. 
+ The app cache helper consists of several small helpful functions for writing and getting data from and to the local disk like metadata, images etc. 
 
 **Include:** 
 
