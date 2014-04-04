@@ -118,13 +118,15 @@ SETUP FAQ
 sudo chmod 755 lib/database/mcjs.sqlite
 ```
 
-* if you get an 'PACKAGENAME is not installed' error, please install the package with NPM.
+* if you get an 'PACKAGENAME is not installed' error, please install the package with NPM. Open a terminal or Command prompt and navigate to the root directory of MediacenterJS and type "npm install PACKAGENAME"
 
 	Example:
 	
 	> 'Error module 'colors' not found'
 
-	```sh		
+        Command:
+
+   	```sh		
 	npm install colors
 	```
 		
