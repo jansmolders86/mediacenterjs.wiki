@@ -7,7 +7,8 @@ This is the core of your app. With and index.js file to control all the incoming
 
 __index.js__
 
-If we look at the hello world example, you will see the following contents
+
+If we look at the example of the index.js below, you will see the following contents
 
 ```js
 // Choose your render engine. The default choice is JADE:  http://jade-lang.com/
