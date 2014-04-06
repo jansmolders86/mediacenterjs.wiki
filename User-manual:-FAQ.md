@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-### I get an 'EACCESS' error!
+### I'm getting an 'EACCESS' error!
 
 Please set the following permissions and run the server using 'sudo'
 
@@ -25,7 +25,8 @@ Open a terminal or Command prompt and navigate to the root directory of Mediacen
 		
 ### I'm getting a 'Socket is not open' error on Windows. 
 
-Please place the bin folder inside the MCJS folder. You can download the binaries here: https://github.com/jansmolders86/mediacenterjs-windows-binaries/archive/master.zip
+Please place the bin folder inside the MCJS folder. 
+You can download the binaries here: https://github.com/jansmolders86/mediacenterjs-windows-binaries/archive/master.zip
 
 ###  I have no audio on Ubuntu. 
 
