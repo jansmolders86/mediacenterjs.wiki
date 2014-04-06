@@ -112,28 +112,7 @@ The program will boot in setup mode, being accessible on localhost:3000 or 'IP o
 SETUP FAQ
 -------------
 
-* If you get an 'EACCESS' error, please set the following permissions and run the server using 'sudo'
-
-```sh 
-sudo chmod 755 lib/database/mcjs.sqlite
-```
-
-* if you get an 'PACKAGENAME is not installed' error, please install the package with NPM. Open a terminal or Command prompt and navigate to the root directory of MediacenterJS and type "npm install PACKAGENAME"
-
-	Example:
-	
-	> 'Error module 'colors' not found'
-
-        Command:
-
-   	```sh		
-	npm install colors
-	```
-		
-* if you get an 'Socket is not open' error on Windows, please place the bin folder inside the MCJS folder. You can download the binaries here: https://github.com/jansmolders86/mediacenterjs-windows-binaries/archive/master.zip
-
-* No audio on Ubuntu: Ubuntu needs 3rd party audio codecs to play mp3.
-
+[FAQ](https://github.com/jansmolders86/mediacenterjs/wiki/User-manual:-FAQ)
 
 Running MediacenterJS
 -------------
