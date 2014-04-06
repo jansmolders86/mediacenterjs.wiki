@@ -13,11 +13,11 @@ sudo chmod 755 lib/database/mcjs.sqlite
 Please install the package with NPM. 
 Open a terminal or Command prompt and navigate to the root directory of MediacenterJS and type "npm install PACKAGENAME"
 
-	Example:
+Example error:
 	
 	> 'Error module 'colors' not found'
 
-        Command:
+Command to solve example error:
 
    	```sh		
 	npm install colors
