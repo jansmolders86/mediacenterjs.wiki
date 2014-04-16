@@ -46,3 +46,7 @@ On Windows: Did you use the bat file in the root directory to start the server? 
 
 On Linux based systems: Please make sure FFMPEG is installed correctly.
 
+###  The plugin manager is really slow
+
+The first time the plugin manager is run, an index needs to be created in order to obtain all the plugins (or apps if you will). This may take some time. After this initial index, the plugin manager should be faster.
+
