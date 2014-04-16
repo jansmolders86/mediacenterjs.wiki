@@ -8,9 +8,7 @@ http://nodejs.org/download/
 
 * Download MediacenterJS from this repository and unzip the contents of the zipfile in a directory of your choice. https://github.com/jansmolders86/mediacenterjs/archive/master.zip
 
-* Before doing anything else please download the following zip and place the contents (bin folder + bat files) in **the root dir** of MediacenterJS. 
-
-https://github.com/jansmolders86/mediacenterjs-windows/archive/master.zip
+* Before doing anything else please download the following zip and place the contents (bin folder + bat files) in **the root dir** of MediacenterJS. https://github.com/jansmolders86/mediacenterjs-windows/archive/master.zip
 
 * After you have downloaded the Windows specific files for MediacenterJS and placed them in the root of the folder, click on the .bat file named **npm-update.bat**. This will download all the node modules MediacenterJS needs to run.
 
