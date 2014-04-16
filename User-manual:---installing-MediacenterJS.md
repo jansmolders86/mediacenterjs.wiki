@@ -1,5 +1,12 @@
 # Installing and setting up MediacenterJS
 
+## What do I need to have installed? 
+
+* FFmpeg installed (included for Windows) 
+* NodeJS installed
+* A modern browser like Chrome(ium)
+* An internet connection
+
 Setup Windows
 -------------
 
