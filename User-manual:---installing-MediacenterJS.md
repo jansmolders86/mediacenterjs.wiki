@@ -8,11 +8,13 @@ http://nodejs.org/download/
 
 * Download MediacenterJS from this repository and unzip the contents of the zipfile in a directory of your choice.
 
-* Before doing anything else please download the following zip and place the contents (bin folder) in the root dir of mediacenterjs. 
+* Before doing anything else please download the following zip and place the contents (bin folder + bat files) in **the root dir** of MediacenterJS. 
 
-https://github.com/jansmolders86/mediacenterjs-windows-binaries/archive/master.zip
+https://github.com/jansmolders86/mediacenterjs-windows/archive/master.zip
 
-* After you have downloaded MediacenterJS binaries and placed them in the root of the folder, click on the .bat file (mediacenterjs.bat) to start the project. 
+* After you have downloaded the Windows specific files for MediacenterJS and placed them in the root of the folder, click on the .bat file named npm-update.bat. This will download all the node modules MediacenterJS needs to run.
+
+After the NPM Update is completed, run mediacenterjs.bat to start the project. 
 
 If you close this window, MCJS will stop working. You can also see useful information about what the server is doing, including error messages and other useful information.
 
