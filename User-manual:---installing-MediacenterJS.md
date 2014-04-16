@@ -6,7 +6,7 @@ Setup Windows
 * Install NodeJS (minimal version 0.10.x)
 http://nodejs.org/download/
 
-* Download MediacenterJS from this repository and unzip the contents of the zipfile in a directory of your choice.
+* Download MediacenterJS from this repository and unzip the contents of the zipfile in a directory of your choice. https://github.com/jansmolders86/mediacenterjs/archive/master.zip
 
 * Before doing anything else please download the following zip and place the contents (bin folder + bat files) in **the root dir** of MediacenterJS. 
 
