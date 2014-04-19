@@ -14,7 +14,7 @@ Setup Windows
 
 https://github.com/jansmolders86/mediacenterjs-windows/raw/master/setup.exe
 
-Starting MediacenterJS:
+**Starting MediacenterJS:**
 
 After running this installer and restarting you computer, run "start server.bat" located in the root of the directory you've installed MediacenterJS to start the project.
 If you close this window, MCJS will stop working. You can also see useful information about what the server is doing, including error messages and other useful information.
