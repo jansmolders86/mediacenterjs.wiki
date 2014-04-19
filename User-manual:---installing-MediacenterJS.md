@@ -11,7 +11,8 @@ Setup Windows
 -------------
 
 * Install MediacenterJS
-http://nodejs.org/download/
+
+https://github.com/jansmolders86/mediacenterjs-windows/raw/master/setup.exe
 
 Starting MediacenterJS:
 
