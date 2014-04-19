@@ -1,5 +1,9 @@
 # Frequently asked questions
 
+### I'm getting an 'EPERM' error!
+
+MediacenterJS can not create and/or write files. Please set the permissions so files can be created and written.
+
 ### I'm getting an 'EACCESS' error!
 
 Please set the following permissions and run the server using 'sudo'
