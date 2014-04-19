@@ -10,18 +10,16 @@
 Setup Windows
 -------------
 
-* Install NodeJS (minimal version 0.10.x)
+* Install MediacenterJS
 http://nodejs.org/download/
 
-* Download MediacenterJS from this repository and unzip the contents of the zipfile in a directory of your choice. https://github.com/jansmolders86/mediacenterjs/archive/master.zip
+Starting MediacenterJS:
 
-* Before doing anything else please download the following zip and place the contents (bin folder + bat files) in **the root dir** of MediacenterJS. https://github.com/jansmolders86/mediacenterjs-windows/archive/master.zip
-
-* After you have downloaded the Windows specific files for MediacenterJS and placed them in the root of the folder, click on the .bat file named **npm-update.bat**. This will download all the node modules MediacenterJS needs to run.
-
-After the NPM Update is completed, run **mediacenterjs.bat** to start the project. 
-
+After running this installer and restarting you computer, run "start server.bat" located in the root of the directory you've installed MediacenterJS to start the project.
 If you close this window, MCJS will stop working. You can also see useful information about what the server is doing, including error messages and other useful information.
+
+Open a browser, preferably Chrome, and type in the address bar: http://localhost:3000
+The program will boot in setup mode.
 
 Setup Ubuntu 13.x/ Mint 15 / Debian Weezy
 -------------
@@ -114,7 +112,7 @@ Use 'sudo node server' if you use a port below 1000
 Folder setup
 -------------
 
-The program will boot in setup mode, being accessible on localhost:3000 or 'IP of the server':3000.
+The program will boot in setup mode, being accessible in your browser on http://localhost:3000 or http://'IP of the server':3000.
 
 SETUP FAQ
 -------------
