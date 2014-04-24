@@ -2,7 +2,7 @@
 
 ### I'm getting an 'EPERM' error!
 
-MediacenterJS can not create and/or write files. Please set the permissions so files can be created and written.
+MediacenterJS can not create and/or write files. Please set the permissions so files can be created and written. If you are using Windows, please right click on the executable and select "Run as administrator".
 
 ### I'm getting an 'EACCESS' error!
 
