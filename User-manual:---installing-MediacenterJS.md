@@ -100,6 +100,7 @@ node server
 ```
 
 If you want to use NPM to install MediacenterJS use:
+(Please note that NPM does not necessary give you the latest version of the repo.) 
 
 ```sh
 npm install mediacenterjs
