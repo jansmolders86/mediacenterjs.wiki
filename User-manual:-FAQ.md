@@ -54,3 +54,6 @@ On Linux based systems: Please make sure FFMPEG is installed correctly.
 
 The first time the plugin manager is run, an index needs to be created in order to obtain all the plugins (or apps if you will). This may take some time. After this initial index, the plugin manager should be faster.
 
+### I'm getting a virus or "Unknow publisher" warning on Windows
+
+As long as you downloaded the setup.exe from the official source (eg Github or the website mediacenterjs.com) there is no need to worry. The software has thoroughly been checked for virusses, malware and other hazardous software with Mcafee and Microsoft security Essentials.
