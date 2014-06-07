@@ -28,10 +28,20 @@ Setup Ubuntu 13.x/ Mint 15 / Debian Weezy
 please paste the following commands in your terminal:
 
 ```sh
-# MediacenterJS Dependencies:
+Install latest version of Nodejs:
 sudo add-apt-repository ppa:chris-lea/node.js
 sudo apt-get update
-sudo apt-get install python-software-properties python g++ make nodejs sqlite3 -y
+sudo apt-get install python-software-properties python g++ make nodejs -y
+```
+
+You can also install Nodejs on Ubuntu using:
+```sh
+sudo apt-get install npm
+```
+
+Then, install sqlite3:
+```sh
+sudo apt-get install sqlite3
 ```
 
 If you do not have a recent version of FFMPEG installed on your system you need to compile a new build:
