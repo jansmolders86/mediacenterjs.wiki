@@ -31,6 +31,9 @@ This file handles:
 * Remote control handling
 * Keyboard handling
 
+Last but not least there is also a generic handler available for video called video.js.
+This file is plain javascript so it easily ties in with any framework. This file is located in the root of the /core/js folder and should not be confused with the file in the plugin folder with the same name. 
+
 ## Tile
 
 The tile located in the public folder has the following dimensions: 160x169px
