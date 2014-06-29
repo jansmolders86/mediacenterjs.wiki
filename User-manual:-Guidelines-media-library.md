@@ -55,4 +55,4 @@ The I3d Tag will be used to determine the correct album information.
 
 # Editing incorrect data
 
-If for some reason the data is sjoen incorrectly, it is easily corrected by hovering over the item in question and clicking on the top right edit icon. A dialog will appear allowing you to edit the details of the file. 
+If for some reason the data is shown incorrectly, it is easily corrected by hovering over the item in question and clicking on the top right edit icon. A dialog will appear allowing you to edit the details of the file. 
