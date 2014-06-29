@@ -2,8 +2,8 @@
 
 ## Techniques
 
-When developing for MediacenterJS you are free to use whatever front end technique you want. 
-Whether you want to use a framework like Angular (As seen in the YouTube app) or Knockout (as seen in the movies, tv and music app) or jQuery or POJO, you can choose yourself. 
+When developing for MediacenterJS you are free to use whatever front end technique you like. 
+Whether you want to use a framework like Angular (As seen in the all the native apps) or Knockout, jQuery or plain javascript, you are free to choose yourself. 
 Angular and Knockout are packaged with MediacenterJS.
 
 Aside from these frameworks MediacenterJS is also packaged with the following 3rd party plugins:
@@ -13,7 +13,7 @@ Aside from these frameworks MediacenterJS is also packaged with the following 3r
 * jQuery Scroll into view
 * jQuery mousewheel
 * jQuery i18n translations
-* jQuery perfect scrollbar 
+* jQuery slim scrollbar 
 
 ## MCJS Core
 
@@ -23,9 +23,13 @@ It handles:
 * UI dialog popup
 * UI dialog messages
 * Stretch images over entire viewport (as seen in Weather app)
+* Screensaver 
+
+There is also a generic handler for accesibility called jquery.remote.js. 
+This file handles:
+
 * Remote control handling
 * Keyboard handling
-* Screensaver 
 
 ## Tile
 
