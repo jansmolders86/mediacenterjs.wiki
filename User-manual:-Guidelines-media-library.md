@@ -48,6 +48,15 @@ If a movie is split into multiple pieces, you can specify it in the filename as 
 
 	> 'Fight Club (1999) CD1.avi'
 
+## Episode filename conventions
+
+Currently only the following episode filename convention is supported:
+
+       > ' the simpons s01e02
+
+So the title of the show followed by the double digit season and the double digit episode number. (Release group, file type and other clutter in the filename will be filtered out).
+Of course the support of episode filename conventions will expand. 
+
 # Music library
 
 Once you specify the location of your music, the music will look in the specified directory for mp3 files. 
