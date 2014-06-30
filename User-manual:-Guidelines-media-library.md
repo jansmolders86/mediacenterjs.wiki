@@ -52,7 +52,7 @@ If a movie is split into multiple pieces, you can specify it in the filename as 
 
 Currently only the following episode filename convention is supported:
 
-       > ' the simpons s01e02
+       > 'the simpons s01e02.avi'
 
 So the title of the show followed by the double digit season and the double digit episode number. (Release group, file type and other clutter in the filename will be filtered out).
 Of course the support of episode filename conventions will expand. 
