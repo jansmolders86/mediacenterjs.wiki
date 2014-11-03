@@ -57,3 +57,6 @@ The first time the plugin manager is run, an index needs to be created in order 
 ### I'm getting a virus or "Unknown publisher" warning on Windows
 
 As long as you downloaded the setup.exe from the official source (eg Github or the website mediacenterjs.com) there is no need to worry. The software has thoroughly been checked for viruses, malware and other hazardous software with Mcafee and Microsoft security Essentials.
+
+If for some reason your virus scanner prevents you from using the exe, you can always use this batch file: https://github.com/jansmolders86/mediacenterjs-windows/blob/master/mediacenterjs.bat
+which is exactly the same as the exe minus the fancy icon.
