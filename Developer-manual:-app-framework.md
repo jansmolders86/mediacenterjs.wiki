@@ -111,3 +111,32 @@ To specify an element that you want to specific, for instance when a a user has 
 
 These classes will also enable keyboard navigation for your app.	
 Please make sure you have include the socket.io client side javascript and the MCJS core plugin to make sure the remote will work in your app.
+
+
+Settings
+-------------
+
+__Basic settings injection__
+
+Of course your app could require some additional settings like a username and password. It is fairly easy to have your settings to show up in the settings panel. 
+
+To do so, you need to include a json in the root of your module called settings.json.
+The JSON should look like this:
+
+```js
+[
+    {
+        "name": "spotifyUser",   //Most be unique!
+        "label": "Spotify Username",
+        "type": "text",  // Currently only the input element is supported. So type can be "text", "password" etc
+        "placeholder": "Spotify Username"
+    },
+    {
+        "name": "spotifyPassword",    //Most be unique!
+        "label": "Spotify password",
+        "type": "password", // Currently only the input element is supported. So type can be "text", "password" etc
+        "placeholder": "Spotify password"
+    }
+]
+
+```
