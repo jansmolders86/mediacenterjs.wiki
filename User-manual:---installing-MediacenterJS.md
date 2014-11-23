@@ -60,6 +60,9 @@ Once NodeJS is installed, install sqlite3:
 sudo apt-get install sqlite3
 ```
 
+Compile FFMPEG for Linux
+----------------
+
 If you do not have a recent version of FFMPEG installed on your system you need to compile a new build:
 
 ```sh
