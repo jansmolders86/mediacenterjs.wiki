@@ -36,7 +36,7 @@ You can also read the mediacenterjs plugin INSTRUCTION.md file located in your n
 Building an App
 -------------
 
-There are thousands of useful node libraries you can use to build your app. Simply install the module you want with NPM and start using it. Just make sure to add any dependencies in your package.json.
+There are thousands of useful node libraries you can use to build your app. Simply install the module you want with NPM and start using it. Just make sure to add any dependencies to your package.json.
 
 
 Deploying your app 
