@@ -22,6 +22,8 @@ If you close this window, MCJS will stop working. You can also see useful inform
 Open a browser, preferably Chrome, and type in the address bar: http://localhost:3000
 The program will boot in setup mode.
 
+If this is the first time you are running MCJS, the application will try to automatically open a browser with the correct webpage for you.
+
 Setup Ubuntu 13.x/ Mint 15 / Debian Weezy
 -------------
 
