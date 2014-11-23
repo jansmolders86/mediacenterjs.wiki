@@ -25,8 +25,8 @@ specifiedPath/f/MyfavouriteMovies/fight club.avi
 ```
 
 ###Filename conventions###
-MCJS will use the filenname to try to get the correct movie details. This way the server does not have to look inside the files to get the metadata, which speeds up the process.
-As you can gather the more precise the title of the movie, the better the scraper will know which movie it is.
+MCJS will use the filename to try to get the correct movie details. This way the server does not have to look inside the files to get the metadata, which speeds up the process.
+Naturally, the more precise the title of the movie, the better the scraper will know which movie it is.
 
 Aside from the title you can make it even easier for the scraper to recognize the movie by adding the date of release like so:
 	
@@ -50,16 +50,11 @@ If a movie is split into multiple pieces, you can specify it in the filename as 
 
 ## Episode filename conventions
 
-Currently only the following episode filename convention is supported:
-
-       > 'the simpons s01e02.avi'
-
-So the title of the show followed by the double digit season and the double digit episode number. (Release group, file type and other clutter in the filename will be filtered out).
-Of course the support of episode filename conventions will expand. 
+Currently MCJS supports every standard episode annotation.
 
 # Music library
 
-Once you specify the location of your music, the music will look in the specified directory for mp3 files. 
+Once you specify the location of your music, the music will look in the specified directory for mp3 & m4a files. 
 The I3d Tag will be used to determine the correct album information. 
 
 # Editing incorrect data
