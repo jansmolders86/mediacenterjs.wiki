@@ -1,9 +1,12 @@
 A 'plugin' or 'app' is basically a wrapper for a feature you can use within MCJS.
 
 An App consists of two parts. A public part and the core backend functionality. (a mini Model View Controller). 
-When you look in the root of MCJS you'll see a folder called 'Apps'. In this folder you can create a new folder.
+When you look in the root of MCJS you'll see a folder called 'Apps'. These are the core apps and a great place to look around and get a feel for the way things work.
 
-This is the core of your app. With and index.js file to control all the incoming route requests, a folder called Views which contains the view (client side HTML) and best practise seperate file(s) for the additional functions you use in your app.
+To start building your own app, you can use the [plugin generator](https://github.com/jansmolders86/mediacenterjs/wiki/Developer-manual:-Start-building-an-app-using-the-app-generator)
+
+The files the generator will generate will be the core of your app. With an index.js file to control all the incoming route requests, a folder called "Views" which contains the view (client side HTML).
+Although the JADE template engine supports loops, getters ans setters, we advise you to keep the view as plain as possible and add functionality using AJAX calls.
 
 __index.js__
 
@@ -26,11 +29,9 @@ exports.index = function(req, res, next){
 
 __The public part of an App / Making it public__
 
-When we go back to the root folder you will also see a folder called public. Everything in this folder is accessible from the client. 
+When we go back to the root folder Of your newly created plugin, you will also see a folder called public. Everything in this folder is accessible from the client.
 
-Add a folder with the same name. 
-
-If you want your app to show up in the dashboard, all you need to do is add a tile.png to your public folder root. 
+If you want your app to show up in the dashboard, all you need to do is add a tile.png or tile.svg to your public folder root. 
 This will alert MCJS that you want your app to be accessible from the dashboard, and it will automatically add it.
 
 (In theory, you can make a background app that hooks on an existing app, or just runs in the background, without having it showing up in the dashboard simply by not adding the tile. It's up to you how you use this functionality.)
