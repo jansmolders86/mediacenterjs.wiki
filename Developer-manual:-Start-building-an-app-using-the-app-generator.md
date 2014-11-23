@@ -38,3 +38,14 @@ Building an App
 
 There are thousands of useful node libraries you can use to build your app. Simply install the module you want with NPM and start using it. 
 In the future there will be a handy package installer to export your app with and I will add example apps.
+
+
+Deploying your app 
+---------------
+
+Once you are satisfied with your app, simply make sure your package.json is up to date and contains the proper info and dependencies.
+Then, open a terminal or command prompt in the directory of your app and type 
+
+     npm publish
+
+NPM os the NodeJS package manager and will be used to publish your plugin. You'll probably need to enter your npm username and password. If you haven't got one yet, you can create one in your terminal or register at npmjs.org
