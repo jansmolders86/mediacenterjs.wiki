@@ -1,7 +1,7 @@
 A 'plugin' or 'app' is basically a wrapper for a feature you can use within MCJS.
 
 An App consists of two parts. A public part and the core backend functionality. (a mini Model View Controller). 
-When you look in the root of MCJS you'll see a folder called 'Apps'. In this folder you can create a new folder or copy the hello world example and rename it.
+When you look in the root of MCJS you'll see a folder called 'Apps'. In this folder you can create a new folder.
 
 This is the core of your app. With and index.js file to control all the incoming route requests, a folder called Views which contains the view (client side HTML) and best practise seperate file(s) for the additional functions you use in your app.
 
