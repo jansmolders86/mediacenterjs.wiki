@@ -2,7 +2,7 @@
 
 Several helper functions are at your disposal so you don't have to reinvent the wheel every time you write something for MediacenterJS.
 
-The following are an explanation of the`most useful helper functions available. These functions are all stored in the /lib/utils and /lib/handler folders. Be sure to examine them whilst writing your code.
+The following are an explanation of the "most usefull" helper functions available. These functions are all stored in the /lib/utils and /lib/handler folders. Be sure to examine them while writing your code.
 
 ## Utilities /lib/utils
 
