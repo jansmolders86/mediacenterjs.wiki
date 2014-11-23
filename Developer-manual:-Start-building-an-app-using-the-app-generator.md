@@ -1,4 +1,4 @@
-# Start building an app using the app generator
+# Start building an app/plugin using the plugin generator
 
 Thanks to Terry Moore there is a handy plugin or app generator for MediacenterJS available at:
 https://github.com/TerryMooreII/mediacenterjs-plugin-generator
