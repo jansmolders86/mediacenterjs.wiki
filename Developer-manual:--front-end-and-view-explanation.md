@@ -36,7 +36,15 @@ This file is plain javascript so it easily ties in with any framework. This file
 
 ## Tile
 
-The tile located in the public folder has the following dimensions: 160x169px
+The tile located in the public folder has the following dimensions: 160x169px.
+You can also add a SVG called 'tile' in the public folder.
+
+If you want to control the color of the tile, you can add a tile.css and add some specific styling like so:
+
+    .tile.NAMEOFPLUGIN{
+        background:#FB8521!important;
+     }
+
 
 # Developer manual - view
 
