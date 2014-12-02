@@ -41,7 +41,7 @@ You can also install Nodejs on Ubuntu using:
 sudo apt-get install npm
 ```
 
-Setup NodeJS for ARM devices running Ubuntu / Debian 
+Build NodeJS for ARM devices running Ubuntu / Debian 
 -------------
 
 ```sh
@@ -55,7 +55,7 @@ Setup NodeJS for ARM devices running Ubuntu / Debian
  which node
 ```
 
-Once NodeJS is installed, install sqlite3:
+Once NodeJS is built, install sqlite3:
 ```sh
 sudo apt-get install sqlite3
 ```
