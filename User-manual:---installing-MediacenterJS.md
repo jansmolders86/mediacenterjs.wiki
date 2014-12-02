@@ -33,8 +33,10 @@ Install latest version of Nodejs
 ```sh
 curl -sL https://deb.nodesource.com/setup | sudo bash -
 apt-get install nodejs
+```
 
 You can also install Nodejs on Ubuntu using:
+
 ```sh
 sudo apt-get install npm
 ```
