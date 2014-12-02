@@ -29,12 +29,10 @@ Setup NodeJS on Ubuntu 13.x/ Mint 15 / Debian Weezy
 
 please paste the following commands in your terminal:
 
+Install latest version of Nodejs
 ```sh
-Install latest version of Nodejs:
-sudo add-apt-repository ppa:chris-lea/node.js
-sudo apt-get update
-sudo apt-get install python-software-properties python g++ make nodejs -y
-```
+curl -sL https://deb.nodesource.com/setup | sudo bash -
+apt-get install nodejs
 
 You can also install Nodejs on Ubuntu using:
 ```sh
