@@ -6,8 +6,6 @@ These are the commands you need to use to build nodejs and all other dependencie
 
 This is a fairly time consuming task as compiling takes a while on the Raspberry Pi.
 
-__Please note a ready to use distro will be available for download very soon.__
-
 This manual is based on the following sources:
 
 http://blogs.wcode.org/2013/09/howto-boot-your-raspberry-pi-into-a-fullscreen-browser-kiosk/
