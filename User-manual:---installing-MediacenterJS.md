@@ -47,8 +47,8 @@ Build NodeJS for ARM devices running Ubuntu / Debian
 ```sh
  cd /usr/local/src
  wget https://nodejs.org/dist/v4.2.2/node-v4.2.2-linux-x86.tar.gz
- tar -xvzf node-v0.10.28.tar.gz
- cd node-v0.10.28
+ tar -xvzf node-v4.2.2.tar.gz
+ cd node-v4.2.2
  sudo ./configure --without-snapshot
  sudo make
  sudo make install
