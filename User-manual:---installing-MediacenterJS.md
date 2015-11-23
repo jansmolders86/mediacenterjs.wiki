@@ -125,7 +125,7 @@ sudo apt-get install git # If you do not have git installed yet
 git clone https://github.com/jansmolders86/mediacenterjs.git
 cd mediacenterjs
 npm install
-node server
+npm start or node server
 ```
 
 If you want to use NPM to install MediacenterJS use:
@@ -134,7 +134,7 @@ If you want to use NPM to install MediacenterJS use:
 ```sh
 npm install mediacenterjs
 cd mediacenterjs
-node server
+npm start or node server
 ```
 
 Use 'sudo node server' if you use a port below 1000
