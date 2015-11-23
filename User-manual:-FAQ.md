@@ -36,6 +36,10 @@ You can download the binaries here: https://github.com/jansmolders86/mediacenter
 
 Ubuntu needs 3rd party audio codecs to play MP3's.
 
+### I'm getting a 'Promise is not defined' error when trying to play a movie
+
+Please make sure you are running the latest version of nodeJS (4 or higher). Older versions do not support this feature. 
+
 ###  I am getting the following error when trying to play a movie: 
 
      events.js:72
