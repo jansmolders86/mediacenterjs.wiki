@@ -1,7 +1,7 @@
 A 'plugin' is basically a wrapper for a feature you can use within MCJS.
 
 A plugin consists of two parts. A public part and the core backend functionality. (a mini Model View Controller). 
-When you look in the root of MCJS you'll see a folder called 'Apps'. These are the core apps and a great place to look around and get a feel for the way things work.
+If you take a look in the root of MCJS you'll see a folder called 'Apps'. These are the core apps and a great place to look around and get a feel for the way things work.
 
 To start building your own plugin, you can use the [plugin generator](https://github.com/jansmolders86/mediacenterjs/wiki/Developer-manual:-Start-building-an-app-using-the-app-generator)
 
