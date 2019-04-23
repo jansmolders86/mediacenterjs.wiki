@@ -93,7 +93,7 @@ export PKG_CONFIG_PATH
    --extra-cflags="-I$HOME/ffmpeg_build/include" --extra-ldflags="-L$HOME/ffmpeg_build/lib" \
    --bindir="$HOME/bin" --extra-libs="-ldl" --enable-gpl --enable-libass \
    --enable-libmp3lame --enable-libtheora --enable-libvorbis \
-   --enable-libx264 --enable-nonfree --enable-x11grab
+   --enable-libx264 --enable-nonfree --enable-libxcb
 make
 make install
 make distclean
