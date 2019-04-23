@@ -9,7 +9,7 @@ Generator script to stream line creation of MediacenterJS plugins.
 
 Install the mediacenterjs-plugin-generator **globally**
 ```
-npm install mediacenterjs-plugin-generator -g
+npm install mediacenterjs-plugin-generator -g or npx mediacenterjs-plugin-generator
 
 ```
 
